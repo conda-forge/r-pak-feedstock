@@ -3,7 +3,7 @@
 
 package:
   name: r-pak
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 7474043d33073a459ad5e7da1c0c066920a26707c5dc7d4c6c103a209d0a87a5
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
